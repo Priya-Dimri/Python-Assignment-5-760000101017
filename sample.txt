@@ -1,0 +1,3 @@
+Python Programming Assignment 5
+Welcome to File Handling in Python 2026!
+Learning read, write and append modes.
